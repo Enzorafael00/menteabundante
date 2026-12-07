@@ -1,0 +1,20 @@
+:root{--fondo:#111A22;--dorado:#D4A03F;--crema:#F1EADB;--suave:#B8B1A3}
+*{box-sizing:border-box}
+html{background:var(--fondo);color:var(--crema)}
+body{margin:0;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:720px;margin:0 auto;padding:56px 24px 40px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:48px}
+header img{width:56px;height:56px}
+header a{color:var(--crema);text-decoration:none;font-weight:700;letter-spacing:.02em;font-size:20px}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(34px,6vw,52px);line-height:1.1;margin:0 0 16px}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:22px;margin:40px 0 8px;color:var(--dorado)}
+p,li{color:var(--crema)}
+.lema{font-size:20px;color:var(--suave);margin:0 0 32px}
+a{color:var(--dorado)}
+ul{padding-left:20px}
+.redes{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}
+.redes a{display:inline-block;padding:12px 18px;border:1px solid var(--dorado);border-radius:6px;text-decoration:none}
+.redes a.principal{background:var(--dorado);color:var(--fondo);font-weight:700}
+.fecha{color:var(--suave);font-size:15px}
+footer{max-width:720px;margin:0 auto;padding:24px;border-top:1px solid #26323D;color:var(--suave);font-size:15px}
+footer a{margin-right:16px}
